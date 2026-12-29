@@ -7,6 +7,16 @@ const tree: TreeType = {
     {
       content: (
         <>
+          <b>Breaking Shadow DOM Boundaries with Puppeteer</b>{" "}
+          <Link href="https://blog.arkark.dev/2026/12/25/shadow-with-puppeteer">
+            <FaExternalLinkAlt className="inline size-3.5"></FaExternalLinkAlt>
+          </Link>
+        </>
+      ),
+    },
+    {
+      content: (
+        <>
           <b>Cross-Site ETag Length Leak</b>{" "}
           <Link href="https://blog.arkark.dev/2025/12/26/etag-length-leak">
             <FaExternalLinkAlt className="inline size-3.5"></FaExternalLinkAlt>
@@ -34,16 +44,6 @@ const tree: TreeType = {
             Network Requests
           </b>{" "}
           <Link href="https://blog.arkark.dev/2025/09/08/asisctf-quals">
-            <FaExternalLinkAlt className="inline size-3.5"></FaExternalLinkAlt>
-          </Link>
-        </>
-      ),
-    },
-    {
-      content: (
-        <>
-          <b>見落としがちなURL正規化によるパストラバーサル</b>{" "}
-          <Link href="https://gmo-cybersecurity.com/blog/url-path-traversal/">
             <FaExternalLinkAlt className="inline size-3.5"></FaExternalLinkAlt>
           </Link>
         </>

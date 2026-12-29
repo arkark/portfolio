@@ -13,6 +13,72 @@ const cves: {
   };
 }[] = [
   {
+    cve: "-",
+    target: {
+      label: "remusao/tldts",
+      url: "https://github.com/remusao/tldts",
+    },
+    info: {
+      label: "GHSA-mf82-cgp5-3vmq",
+      url: "https://github.com/remusao/tldts/security/advisories/GHSA-mf82-cgp5-3vmq",
+    },
+  },
+  {
+    cve: "CVE-2026-92075",
+    target: {
+      label: "Firefox",
+      url: "https://github.com/mozilla-firefox/firefox",
+    },
+    info: {
+      label: "Bug 2063814",
+      url: "https://bugzilla.mozilla.org/show_bug.cgi?id=2063814",
+    },
+  },
+  {
+    cve: "CVE-2026-156826",
+    target: {
+      label: "nyariv/SandboxJS",
+      url: "https://github.com/nyariv/SandboxJS",
+    },
+    info: {
+      label: "GHSA-6hwh-3fp5-2m4f",
+      url: "https://github.com/nyariv/SandboxJS/security/advisories/GHSA-6hwh-3fp5-2m4f",
+    },
+  },
+  {
+    cve: "CVE-2026-156823",
+    target: {
+      label: "nyariv/SandboxJS",
+      url: "https://github.com/nyariv/SandboxJS",
+    },
+    info: {
+      label: "GHSA-w2c7-wq77-2wj7",
+      url: "https://github.com/nyariv/SandboxJS/security/advisories/GHSA-w2c7-wq77-2wj7",
+    },
+  },
+  {
+    cve: "CVE-2026-77322",
+    target: {
+      label: "emiago/sipgo",
+      url: "https://github.com/emiago/sipgo",
+    },
+    info: {
+      label: "GHSA-8h6x-h86x-75wh",
+      url: "https://github.com/emiago/sipgo/security/advisories/GHSA-8h6x-h86x-75wh",
+    },
+  },
+  {
+    cve: "CVE-2026-58268",
+    target: {
+      label: "emiago/sipgo",
+      url: "https://github.com/emiago/sipgo",
+    },
+    info: {
+      label: "GHSA-pg59-5vwg-4jxq",
+      url: "https://github.com/emiago/sipgo/security/advisories/GHSA-pg59-5vwg-4jxq",
+    },
+  },
+  {
     cve: "CVE-2025-53626",
     target: {
       label: "pdfme/pdfme",
